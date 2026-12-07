@@ -1,5 +1,4 @@
 ## Hi there 👋
-
 <!--
 **J0S3-LEON/J0S3-LEON** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +13,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+[![J0S3-LEON's GitHubCard](https://githubcard.com/J0S3-LEON.svg?d=f66UMbHBKZbh)](https://githubcard.com/J0S3-LEON/card?utm_source=github&utm_medium=readme)
